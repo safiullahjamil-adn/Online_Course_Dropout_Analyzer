@@ -1,0 +1,482 @@
+Student_ID,Student_Name,Age,Gender,Course_Name,Instructor,Enrollment_Date,Completion_Status,Completion_Percentage,Dropout,Dropout_Reason,Attendance,Quiz_Average,Assignment_Average,Course_Duration,Payment_Status
+STU0001,Sara Khan,20,Male,Data Science,Dr. Sana Malik,2026-01-16,Dropped,17.3,Yes,No Time,53.1,53.7,60.7,11 Weeks,Pending
+STU0002,Hamza Qureshi,28,Female,Python Programming,Mr. Bilal Ahmed,2025-06-04,Completed,100.0,No,N/A,83.5,74.7,95.4,10 Weeks,Paid
+STU0003,Komal Javed,21,Female,Web Development,Ms. Ayesha Khan,2025-12-15,Completed,100.0,No,N/A,72.9,94.7,86.1,8 Weeks,Paid
+STU0004,Ayesha Tariq,21,Female,Graphic Design,Mr. Umar Farooq,2025-07-24,Completed,100.0,No,N/A,91.1,66.6,73.0,8 Weeks,Paid
+STU0005,Salman Farooq,35,Male,UI/UX Design,Mr. Bilal Ahmed,2025-12-01,Completed,100.0,No,N/A,76.3,74.3,97.8,7 Weeks,Paid
+STU0006,Danish Abbasi,26,Male,UI/UX Design,Dr. Sana Malik,2025-01-15,Completed,100.0,No,N/A,79.7,91.9,67.0,10 Weeks,Paid
+STU0007,Maham Rashid,30,Female,Digital Marketing,Dr. Sana Malik,2025-09-23,Dropped,53.7,Yes,Poor Instructor,48.9,35.0,30.6,7 Weeks,Pending
+STU0008,Salman Baig,34,Female,Machine Learning,Dr. Ahsan Raza,2026-04-20,In Progress,66.0,No,N/A,74.8,88.8,85.9,12 Weeks,Paid
+STU0009,Zeeshan Mirza,23,Male,Data Science,Mr. Umar Farooq,2025-09-04,Completed,100.0,No,N/A,89.2,68.9,80.2,16 Weeks,Paid
+STU0010,Zainab Chaudhry,27,Male,Web Development,Dr. Ahsan Raza,2025-05-11,Dropped,34.7,Yes,Health Issues,55.0,48.6,25.0,9 Weeks,Paid
+STU0011,Usman Ansari,35,Male,Web Development,Mr. Umar Farooq,2025-02-06,Completed,100.0,No,N/A,84.6,67.4,91.6,8 Weeks,Paid
+STU0012,Laiba Baig,21,Male,Cyber Security,Dr. Sana Malik,2025-02-15,In Progress,86.9,No,N/A,91.4,79.0,88.5,14 Weeks,Paid
+STU0013,Sara Butt,20,Male,Data Science,Mr. Umar Farooq,2025-08-08,Dropped,17.7,Yes,Lost Interest,29.9,32.5,50.2,14 Weeks,Paid
+STU0014,Maham Chaudhry,31,Female,UI/UX Design,Ms. Zainab Tariq,2026-03-30,Dropped,36.7,Yes,No Time,30.9,46.6,41.3,10 Weeks,Paid
+STU0015,Naveed Baig,22,Female,Python Programming,Mr. Bilal Ahmed,2025-01-18,Completed,100.0,No,N/A,91.8,93.0,68.8,6 Weeks,Paid
+STU0016,Ahmed Raza,25,Male,Graphic Design,Dr. Kamran Iqbal,2025-03-15,Completed,100.0,No,N/A,95.8,84.3,66.8,6 Weeks,Refunded
+STU0017,Faisal Qureshi,40,Female,UI/UX Design,Mr. Bilal Ahmed,2025-03-20,In Progress,66.4,No,N/A,70.1,78.7,97.4,9 Weeks,Paid
+STU0018,Laiba Farooq,19,Male,Web Development,Mr. Bilal Ahmed,2025-01-26,Dropped,36.9,Yes,Job Commitment,44.4,56.2,27.3,8 Weeks,Paid
+STU0019,Mehak Raza,31,Female,Data Science,Mr. Umar Farooq,2025-06-25,Completed,100.0,No,N/A,73.6,96.2,73.6,16 Weeks,Paid
+STU0020,Hassan Khan,32,Male,Web Development,Ms. Ayesha Khan,2025-12-27,Completed,100.0,No,N/A,73.9,87.6,81.0,9 Weeks,Pending
+STU0021,Mehak Mirza,18,Female,Web Development,Ms. Ayesha Khan,2026-03-30,In Progress,94.3,No,N/A,81.1,70.5,94.2,10 Weeks,Paid
+STU0022,Zeeshan Mirza,33,Female,Machine Learning,Dr. Ahsan Raza,2025-03-07,Dropped,45.8,Yes,Health Issues,27.0,39.9,33.4,13 Weeks,Paid
+STU0023,Rizwan Javed,40,Female,Data Science,Dr. Ahsan Raza,2025-04-07,Completed,100.0,No,N/A,80.0,69.6,99.3,12 Weeks,Paid
+STU0024,Sara Sheikh,29,Male,Data Science,Ms. Hira Siddiqui,2025-03-10,Dropped,54.7,Yes,Financial Issues,44.6,59.2,48.3,15 Weeks,Paid
+STU0025,Iqra Farooq,23,Female,Web Development,Dr. Ahsan Raza,2025-06-29,Completed,100.0,No,N/A,86.8,95.6,99.1,8 Weeks,Paid
+STU0026,Sara Ansari,25,Male,Machine Learning,Ms. Zainab Tariq,2025-12-17,In Progress,93.7,No,N/A,94.3,74.3,92.6,18 Weeks,Paid
+STU0027,Sana Chaudhry,38,Female,Digital Marketing,Ms. Hira Siddiqui,2025-04-24,Completed,100.0,No,N/A,89.8,78.9,74.8,5 Weeks,Paid
+STU0028,Danish Qureshi,37,Male,Python Programming,Dr. Kamran Iqbal,2025-01-25,Dropped,14.8,Yes,Technical Problems,63.3,39.3,29.3,8 Weeks,Paid
+STU0029,Hassan Butt,37,Female,Web Development,Ms. Ayesha Khan,2025-06-08,Dropped,5.1,Yes,Lost Interest,61.7,48.8,53.8,11 Weeks,Paid
+STU0030,Kashif Farooq,37,Female,Graphic Design,Dr. Kamran Iqbal,2025-06-29,Completed,100.0,No,N/A,90.9,84.4,71.7,9 Weeks,Paid
+STU0031,Hamza Raza,27,Female,Python Programming,Ms. Ayesha Khan,2026-02-18,In Progress,83.7,No,N/A,79.7,80.5,88.6,9 Weeks,Paid
+STU0032,Hassan Baig,31,Male,Web Development,Dr. Kamran Iqbal,2026-02-10,Completed,100.0,No,N/A,70.7,73.6,81.6,14 Weeks,Paid
+STU0033,Laiba Baig,19,Male,UI/UX Design,Ms. Ayesha Khan,2026-03-22,In Progress,93.6,No,N/A,96.6,92.2,72.7,6 Weeks,Paid
+STU0034,Farah Baig,23,Female,UI/UX Design,Ms. Zainab Tariq,2025-10-11,Dropped,59.3,Yes,Technical Problems,46.8,63.3,60.7,10 Weeks,Refunded
+STU0035,Sana Butt,28,Male,Graphic Design,Mr. Bilal Ahmed,2025-04-01,In Progress,80.3,No,N/A,88.8,74.6,67.7,8 Weeks,Paid
+STU0036,Shahzad Abbasi,36,Male,Machine Learning,Dr. Kamran Iqbal,2025-06-15,Dropped,43.9,Yes,Technical Problems,22.9,44.3,46.7,14 Weeks,Paid
+STU0037,Sana Qureshi,33,Male,UI/UX Design,Dr. Kamran Iqbal,2025-12-07,Dropped,46.4,Yes,Lost Interest,58.4,63.4,41.8,8 Weeks,Paid
+STU0038,Areeba Rashid,36,Male,Digital Marketing,Ms. Ayesha Khan,2025-04-23,Completed,100.0,No,N/A,95.2,97.2,99.3,7 Weeks,Paid
+STU0039,Shahzad Hussain,20,Female,Cyber Security,Dr. Ahsan Raza,2025-10-12,Dropped,7.8,Yes,Technical Problems,37.1,37.4,38.1,11 Weeks,Paid
+STU0040,Omar Khan,37,Male,Python Programming,Dr. Sana Malik,2025-12-08,Completed,100.0,No,N/A,93.4,87.8,91.4,7 Weeks,Pending
+STU0041,Hamza Sheikh,21,Male,Machine Learning,Mr. Umar Farooq,2026-04-08,Dropped,30.6,Yes,No Time,31.5,42.9,49.2,15 Weeks,Pending
+STU0042,Salman Malik,36,Male,Cyber Security,Ms. Hira Siddiqui,2025-06-04,Dropped,9.2,Yes,Poor Instructor,51.1,52.0,29.1,11 Weeks,Refunded
+STU0043,Noor Baig,40,Male,Cyber Security,Dr. Kamran Iqbal,2026-05-01,Completed,100.0,No,N/A,70.4,79.7,82.2,14 Weeks,Paid
+STU0044,Sidra Hussain,28,Male,Machine Learning,Ms. Ayesha Khan,2025-01-27,Completed,100.0,No,N/A,97.6,92.1,81.3,16 Weeks,Paid
+STU0045,Sadia Iqbal,29,Female,Graphic Design,Ms. Hira Siddiqui,2026-02-01,Completed,100.0,No,N/A,90.0,76.8,82.3,9 Weeks,Paid
+STU0046,Farah Tariq,40,Female,Graphic Design,Ms. Zainab Tariq,2025-06-11,Completed,100.0,No,N/A,85.5,71.7,73.4,8 Weeks,Paid
+STU0047,Laiba Chaudhry,31,Female,UI/UX Design,Ms. Hira Siddiqui,2026-04-19,Completed,100.0,No,N/A,90.8,75.7,85.4,8 Weeks,Paid
+STU0048,Amna Iqbal,24,Female,UI/UX Design,Mr. Umar Farooq,2026-01-28,Completed,100.0,No,N/A,75.8,69.2,83.8,7 Weeks,Paid
+STU0049,Sara Ahmed,35,Female,Graphic Design,Mr. Bilal Ahmed,2025-04-05,Completed,100.0,No,N/A,80.8,75.6,89.8,7 Weeks,Paid
+STU0050,Adeel Malik,20,Female,UI/UX Design,Ms. Zainab Tariq,2026-05-30,Dropped,20.6,Yes,Poor Instructor,41.5,41.9,63.6,10 Weeks,Refunded
+STU0051,Farah Qureshi,37,Male,Data Science,Dr. Kamran Iqbal,2025-06-19,Completed,100.0,No,N/A,94.3,98.2,68.0,10 Weeks,Paid
+STU0052,Nida Iqbal,26,Male,UI/UX Design,Mr. Bilal Ahmed,2026-01-04,In Progress,71.9,No,N/A,88.6,86.3,90.9,10 Weeks,Pending
+STU0053,Faisal Baig,20,Male,Web Development,Mr. Umar Farooq,2026-04-28,Dropped,5.1,Yes,Lost Interest,40.3,50.8,36.7,9 Weeks,Paid
+STU0054,Hina Yousaf,36,Female,Web Development,Ms. Zainab Tariq,2025-08-31,Completed,100.0,No,N/A,97.3,93.9,67.5,9 Weeks,Paid
+STU0055,Maham Butt,37,Female,Data Science,Dr. Ahsan Raza,2026-01-01,Completed,100.0,No,N/A,78.2,83.9,80.3,15 Weeks,Paid
+STU0056,Amna Ansari,34,Female,Data Science,Mr. Umar Farooq,2025-06-25,Dropped,52.3,Yes,Poor Instructor,46.4,30.7,55.6,16 Weeks,Pending
+STU0057,Shahzad Ansari,27,Female,Machine Learning,Dr. Ahsan Raza,2025-10-25,In Progress,78.3,No,N/A,82.3,76.2,68.7,19 Weeks,Paid
+STU0058,Naveed Baig,31,Male,UI/UX Design,Dr. Sana Malik,2026-01-27,Dropped,11.4,Yes,Too Difficult,54.8,60.3,58.0,8 Weeks,Pending
+STU0059,Zainab Khan,38,Male,Digital Marketing,Mr. Bilal Ahmed,2025-09-23,In Progress,67.9,No,N/A,86.5,97.5,80.3,7 Weeks,Paid
+STU0060,Mariam Ansari,40,Female,Graphic Design,Mr. Umar Farooq,2025-08-27,Completed,100.0,No,N/A,99.8,97.0,81.2,9 Weeks,Paid
+STU0061,Usman Raza,26,Female,Cyber Security,Ms. Hira Siddiqui,2025-01-20,Completed,100.0,No,N/A,86.5,78.4,97.3,13 Weeks,Paid
+STU0062,Rabia Javed,35,Female,Graphic Design,Ms. Zainab Tariq,2026-01-12,In Progress,82.6,No,N/A,89.8,95.3,80.6,8 Weeks,Paid
+STU0063,Kashif Abbasi,39,Male,Digital Marketing,Ms. Zainab Tariq,2025-01-19,Completed,100.0,No,N/A,77.0,92.1,66.5,5 Weeks,Paid
+STU0064,Mariam Qureshi,38,Male,Python Programming,Ms. Ayesha Khan,2025-01-27,Dropped,23.3,Yes,Job Commitment,24.5,59.6,29.0,10 Weeks,Paid
+STU0065,Naveed Abbasi,28,Female,UI/UX Design,Dr. Ahsan Raza,2026-01-21,Completed,100.0,No,N/A,81.9,67.8,76.5,8 Weeks,Paid
+STU0066,Hina Khan,19,Female,Data Science,Dr. Ahsan Raza,2025-06-20,Dropped,59.9,Yes,No Time,53.6,45.2,28.9,12 Weeks,Paid
+STU0067,Mehak Abbasi,37,Male,Graphic Design,Ms. Zainab Tariq,2025-10-28,Completed,100.0,No,N/A,82.4,88.9,71.3,7 Weeks,Paid
+STU0068,Hamza Raza,32,Female,Machine Learning,Mr. Umar Farooq,2025-07-14,Dropped,30.3,Yes,Poor Instructor,50.0,61.5,43.6,16 Weeks,Pending
+STU0069,Waleed Rashid,27,Female,Cyber Security,Dr. Ahsan Raza,2025-10-15,Completed,100.0,No,N/A,100.0,94.9,68.7,16 Weeks,Paid
+STU0070,Faisal Tariq,37,Female,Cyber Security,Dr. Sana Malik,2025-08-20,Dropped,42.7,Yes,Job Commitment,53.5,31.7,49.3,16 Weeks,Refunded
+STU0071,Sara Sheikh,32,Male,Web Development,Ms. Hira Siddiqui,2025-06-23,Completed,100.0,No,N/A,89.8,94.3,87.0,14 Weeks,Pending
+STU0072,Sana Farooq,26,Female,Machine Learning,Mr. Umar Farooq,2026-01-05,Dropped,46.1,Yes,Health Issues,27.9,34.6,46.6,17 Weeks,Paid
+STU0073,Farah Chaudhry,20,Female,Digital Marketing,Dr. Ahsan Raza,2025-10-09,Completed,100.0,No,N/A,99.0,95.1,90.3,4 Weeks,Refunded
+STU0074,Bilal Tariq,33,Male,Graphic Design,Ms. Hira Siddiqui,2025-10-16,Completed,100.0,No,N/A,90.2,85.5,93.8,8 Weeks,Pending
+STU0075,Sara Sheikh,33,Male,Web Development,Ms. Ayesha Khan,2025-07-15,Completed,100.0,No,N/A,91.0,87.7,69.1,14 Weeks,Paid
+STU0076,Mariam Qureshi,38,Male,Web Development,Ms. Zainab Tariq,2026-03-28,Completed,100.0,No,N/A,90.1,91.0,98.1,11 Weeks,Paid
+STU0077,Noor Javed,38,Female,Cyber Security,Dr. Ahsan Raza,2026-01-13,Completed,100.0,No,N/A,76.5,80.6,73.3,10 Weeks,Paid
+STU0078,Rabia Tariq,22,Male,Cyber Security,Ms. Ayesha Khan,2025-01-26,Dropped,57.2,Yes,Too Difficult,57.1,33.2,33.5,10 Weeks,Paid
+STU0079,Mariam Siddiqui,35,Female,Web Development,Mr. Bilal Ahmed,2025-04-15,Completed,100.0,No,N/A,93.2,92.6,85.9,14 Weeks,Paid
+STU0080,Fatima Siddiqui,31,Male,Data Science,Ms. Ayesha Khan,2026-05-23,Completed,100.0,No,N/A,93.7,73.3,76.3,11 Weeks,Paid
+STU0081,Laiba Sheikh,32,Male,UI/UX Design,Dr. Ahsan Raza,2025-12-02,Completed,100.0,No,N/A,83.6,72.8,86.5,10 Weeks,Paid
+STU0082,Hassan Siddiqui,26,Female,UI/UX Design,Dr. Kamran Iqbal,2025-10-30,Completed,100.0,No,N/A,97.3,67.6,67.8,6 Weeks,Paid
+STU0083,Nida Qureshi,32,Male,Graphic Design,Dr. Kamran Iqbal,2025-07-31,Completed,100.0,No,N/A,91.1,94.8,87.8,9 Weeks,Paid
+STU0084,Adeel Raza,20,Male,Digital Marketing,Ms. Ayesha Khan,2025-11-13,Completed,100.0,No,N/A,79.4,75.9,73.9,7 Weeks,Refunded
+STU0085,Shahzad Chaudhry,39,Female,Cyber Security,Dr. Ahsan Raza,2025-05-23,Dropped,49.6,Yes,Health Issues,45.0,50.5,47.5,12 Weeks,Pending
+STU0086,Farah Chaudhry,21,Female,Graphic Design,Dr. Sana Malik,2025-12-07,Completed,100.0,No,N/A,76.4,88.0,72.8,6 Weeks,Paid
+STU0087,Sana Khan,23,Female,Cyber Security,Mr. Umar Farooq,2025-01-23,In Progress,83.9,No,N/A,89.3,65.9,97.5,16 Weeks,Paid
+STU0088,Laiba Iqbal,30,Female,Digital Marketing,Ms. Zainab Tariq,2026-03-05,Completed,100.0,No,N/A,82.0,70.0,87.2,5 Weeks,Paid
+STU0089,Fatima Raza,26,Female,Digital Marketing,Dr. Kamran Iqbal,2025-12-28,Dropped,47.7,Yes,Financial Issues,45.5,33.0,27.1,6 Weeks,Pending
+STU0090,Sidra Ansari,34,Female,UI/UX Design,Dr. Ahsan Raza,2025-11-05,Completed,100.0,No,N/A,85.4,77.1,68.9,8 Weeks,Paid
+STU0091,Danish Malik,18,Female,Web Development,Dr. Kamran Iqbal,2025-08-03,Completed,100.0,No,N/A,79.0,72.4,69.8,8 Weeks,Paid
+STU0092,Komal Raza,28,Female,Machine Learning,Dr. Kamran Iqbal,2025-09-06,Dropped,32.5,Yes,Too Difficult,57.5,58.2,27.9,15 Weeks,Paid
+STU0093,Bilal Tariq,31,Female,Cyber Security,Ms. Ayesha Khan,2025-11-10,Dropped,58.1,Yes,Health Issues,27.7,63.2,43.4,10 Weeks,Paid
+STU0094,Omar Chaudhry,29,Male,Cyber Security,Dr. Sana Malik,2025-05-20,Completed,100.0,No,N/A,93.4,67.7,87.2,12 Weeks,Paid
+STU0095,Imran Rashid,32,Female,Data Science,Ms. Hira Siddiqui,2026-02-24,Dropped,38.1,Yes,Job Commitment,54.2,52.9,32.1,11 Weeks,Paid
+STU0096,Rizwan Ahmed,19,Female,Machine Learning,Mr. Umar Farooq,2025-10-08,Dropped,39.7,Yes,No Time,55.8,50.7,39.1,19 Weeks,Paid
+STU0097,Sara Baig,36,Male,Data Science,Ms. Hira Siddiqui,2025-01-21,Completed,100.0,No,N/A,87.8,78.5,85.3,16 Weeks,Refunded
+STU0098,Amna Ahmed,25,Female,UI/UX Design,Ms. Zainab Tariq,2025-01-31,Completed,100.0,No,N/A,94.3,94.3,99.4,6 Weeks,Paid
+STU0099,Bilal Javed,39,Female,Machine Learning,Mr. Umar Farooq,2025-02-21,Dropped,26.3,Yes,Health Issues,54.9,53.8,27.1,16 Weeks,Paid
+STU0100,Areeba Siddiqui,37,Male,Graphic Design,Mr. Umar Farooq,2025-07-04,In Progress,73.0,No,N/A,87.5,69.9,77.2,10 Weeks,Refunded
+STU0101,Ayesha Qureshi,34,Female,Cyber Security,Dr. Ahsan Raza,2025-12-19,Completed,100.0,No,N/A,91.1,98.1,99.9,16 Weeks,Pending
+STU0102,Faisal Malik,34,Male,Digital Marketing,Ms. Hira Siddiqui,2025-02-04,Completed,100.0,No,N/A,93.0,71.7,100.0,5 Weeks,Paid
+STU0103,Sara Qureshi,29,Male,Machine Learning,Ms. Zainab Tariq,2026-03-19,Completed,100.0,No,N/A,90.8,86.9,96.6,14 Weeks,Paid
+STU0104,Omar Chaudhry,39,Female,Graphic Design,Ms. Zainab Tariq,2025-04-30,Completed,100.0,No,N/A,77.2,98.8,92.5,9 Weeks,Pending
+STU0105,Fatima Ansari,29,Male,Graphic Design,Ms. Ayesha Khan,2025-09-21,Completed,100.0,No,N/A,74.9,72.0,86.2,10 Weeks,Pending
+STU0106,Waleed Khan,31,Male,Graphic Design,Dr. Kamran Iqbal,2026-03-15,Dropped,29.7,Yes,Lost Interest,43.1,59.1,28.7,8 Weeks,Refunded
+STU0107,Mariam Siddiqui,19,Female,Digital Marketing,Ms. Zainab Tariq,2025-01-12,Completed,100.0,No,N/A,70.8,97.6,94.4,4 Weeks,Paid
+STU0108,Salman Mirza,31,Male,Machine Learning,Mr. Umar Farooq,2025-10-08,Completed,100.0,No,N/A,97.2,65.7,72.5,19 Weeks,Paid
+STU0109,Salman Javed,18,Male,Web Development,Mr. Bilal Ahmed,2026-05-12,Completed,100.0,No,N/A,93.8,81.0,68.9,9 Weeks,Pending
+STU0110,Hassan Mirza,35,Male,Graphic Design,Dr. Kamran Iqbal,2025-07-26,Completed,100.0,No,N/A,82.5,88.3,68.0,8 Weeks,Refunded
+STU0111,Rabia Siddiqui,19,Female,UI/UX Design,Ms. Hira Siddiqui,2025-11-19,Dropped,19.0,Yes,No Time,20.7,57.6,38.8,8 Weeks,Pending
+STU0112,Sara Sheikh,24,Male,Machine Learning,Dr. Sana Malik,2025-06-20,In Progress,78.7,No,N/A,75.5,69.7,90.1,19 Weeks,Pending
+STU0113,Faisal Chaudhry,19,Female,Python Programming,Mr. Umar Farooq,2025-12-29,Completed,100.0,No,N/A,94.5,81.6,66.3,10 Weeks,Paid
+STU0114,Sadia Chaudhry,34,Female,Data Science,Ms. Ayesha Khan,2025-10-25,Completed,100.0,No,N/A,96.8,78.5,99.1,13 Weeks,Paid
+STU0115,Salman Qureshi,23,Female,Cyber Security,Ms. Hira Siddiqui,2025-08-01,Dropped,14.9,Yes,Poor Instructor,33.2,33.6,38.1,16 Weeks,Paid
+STU0116,Areeba Chaudhry,34,Male,UI/UX Design,Dr. Ahsan Raza,2025-03-17,Dropped,38.8,Yes,Too Difficult,39.6,52.4,56.7,8 Weeks,Paid
+STU0117,Imran Ahmed,37,Male,Machine Learning,Ms. Zainab Tariq,2025-06-23,Completed,100.0,No,N/A,72.0,92.2,77.8,19 Weeks,Paid
+STU0118,Zainab Khan,23,Female,Digital Marketing,Dr. Kamran Iqbal,2025-05-11,Completed,100.0,No,N/A,85.9,78.9,87.7,4 Weeks,Paid
+STU0119,Usman Raza,32,Male,Data Science,Ms. Zainab Tariq,2026-01-23,Dropped,29.5,Yes,Job Commitment,64.8,40.0,61.7,15 Weeks,Paid
+STU0120,Hamza Farooq,29,Male,Data Science,Ms. Ayesha Khan,2025-01-26,In Progress,86.0,No,N/A,91.3,84.2,75.2,16 Weeks,Paid
+STU0121,Usman Yousaf,20,Male,Web Development,Mr. Umar Farooq,2026-02-04,Completed,100.0,No,N/A,80.8,85.0,81.4,14 Weeks,Refunded
+STU0122,Hassan Baig,32,Female,Cyber Security,Mr. Bilal Ahmed,2025-06-02,Completed,100.0,No,N/A,93.1,93.8,67.6,13 Weeks,Refunded
+STU0123,Hamza Butt,40,Male,Machine Learning,Ms. Hira Siddiqui,2026-03-31,Completed,100.0,No,N/A,96.0,94.1,83.1,18 Weeks,Paid
+STU0124,Junaid Farooq,36,Male,Graphic Design,Mr. Bilal Ahmed,2026-01-28,Completed,100.0,No,N/A,86.5,69.4,75.6,7 Weeks,Paid
+STU0125,Imran Qureshi,37,Male,Digital Marketing,Ms. Zainab Tariq,2025-08-21,In Progress,61.1,No,N/A,71.4,87.5,85.2,4 Weeks,Paid
+STU0126,Hamza Baig,31,Female,Graphic Design,Ms. Zainab Tariq,2026-01-02,Completed,100.0,No,N/A,94.2,79.2,80.9,9 Weeks,Paid
+STU0127,Junaid Javed,21,Female,Web Development,Dr. Sana Malik,2026-03-24,In Progress,72.5,No,N/A,99.6,77.1,79.0,10 Weeks,Paid
+STU0128,Hamza Butt,36,Female,UI/UX Design,Dr. Sana Malik,2025-10-18,Dropped,12.7,Yes,Technical Problems,22.3,63.1,59.6,7 Weeks,Paid
+STU0129,Nida Rashid,29,Male,Machine Learning,Dr. Ahsan Raza,2025-09-15,Dropped,32.4,Yes,Job Commitment,33.9,30.8,62.8,19 Weeks,Refunded
+STU0130,Noor Abbasi,29,Male,Graphic Design,Dr. Kamran Iqbal,2025-03-11,Completed,100.0,No,N/A,70.2,68.8,69.7,9 Weeks,Paid
+STU0131,Mehak Yousaf,21,Male,Python Programming,Ms. Ayesha Khan,2026-02-26,Completed,100.0,No,N/A,72.2,82.6,91.8,8 Weeks,Paid
+STU0132,Sara Ahmed,22,Female,Cyber Security,Ms. Zainab Tariq,2025-01-16,Dropped,35.7,Yes,Technical Problems,36.5,35.0,49.1,12 Weeks,Paid
+STU0133,Junaid Mirza,35,Female,UI/UX Design,Mr. Umar Farooq,2025-03-05,Dropped,12.7,Yes,Poor Instructor,61.9,41.1,40.7,10 Weeks,Pending
+STU0134,Ali Yousaf,33,Female,UI/UX Design,Dr. Sana Malik,2025-11-29,Completed,100.0,No,N/A,99.4,85.4,92.9,8 Weeks,Paid
+STU0135,Sara Rashid,40,Male,Python Programming,Dr. Sana Malik,2026-03-10,Completed,100.0,No,N/A,88.6,94.4,70.2,10 Weeks,Paid
+STU0136,Fatima Siddiqui,34,Male,Python Programming,Ms. Hira Siddiqui,2025-11-03,Completed,100.0,No,N/A,76.1,82.6,86.4,7 Weeks,Paid
+STU0137,Zeeshan Yousaf,33,Male,UI/UX Design,Dr. Sana Malik,2025-12-27,Completed,100.0,No,N/A,86.0,84.1,88.7,7 Weeks,Pending
+STU0138,Sana Sheikh,21,Female,Graphic Design,Dr. Kamran Iqbal,2026-02-10,In Progress,87.5,No,N/A,90.7,82.1,81.8,8 Weeks,Paid
+STU0139,Zeeshan Ansari,24,Male,Digital Marketing,Mr. Umar Farooq,2025-04-20,Completed,100.0,No,N/A,78.6,90.0,77.1,5 Weeks,Paid
+STU0140,Shahzad Butt,40,Female,Graphic Design,Ms. Ayesha Khan,2025-07-25,Dropped,18.2,Yes,Lost Interest,22.3,61.7,34.0,10 Weeks,Paid
+STU0141,Faisal Butt,27,Male,Machine Learning,Ms. Ayesha Khan,2025-08-28,Dropped,27.4,Yes,Lost Interest,62.1,60.7,44.1,14 Weeks,Pending
+STU0142,Areeba Ansari,23,Female,Web Development,Dr. Ahsan Raza,2025-05-31,In Progress,95.6,No,N/A,75.3,95.9,71.2,14 Weeks,Pending
+STU0143,Usman Mirza,32,Female,Python Programming,Dr. Sana Malik,2025-08-01,In Progress,73.1,No,N/A,83.6,87.4,83.4,6 Weeks,Pending
+STU0144,Omar Farooq,37,Female,Data Science,Dr. Kamran Iqbal,2025-05-27,Dropped,40.7,Yes,Poor Instructor,52.3,30.5,38.5,13 Weeks,Pending
+STU0145,Rizwan Hussain,28,Female,Digital Marketing,Dr. Ahsan Raza,2025-06-28,Dropped,15.2,Yes,Poor Instructor,26.3,41.3,34.9,4 Weeks,Paid
+STU0146,Hina Malik,38,Female,Graphic Design,Ms. Hira Siddiqui,2025-06-16,Completed,100.0,No,N/A,73.5,75.7,79.2,7 Weeks,Paid
+STU0147,Nida Tariq,39,Male,Web Development,Ms. Zainab Tariq,2026-03-29,Dropped,13.4,Yes,Job Commitment,53.6,51.2,41.6,11 Weeks,Pending
+STU0148,Laiba Baig,21,Male,Digital Marketing,Ms. Zainab Tariq,2025-08-21,Dropped,8.4,Yes,Financial Issues,44.6,47.7,47.9,4 Weeks,Paid
+STU0149,Hina Khan,30,Female,Data Science,Dr. Ahsan Raza,2025-10-20,Completed,100.0,No,N/A,74.0,79.5,84.7,16 Weeks,Paid
+STU0150,Adeel Ahmed,27,Female,Web Development,Mr. Bilal Ahmed,2026-05-13,Completed,100.0,No,N/A,71.9,99.8,97.7,11 Weeks,Paid
+STU0151,Ayesha Javed,22,Female,Machine Learning,Ms. Ayesha Khan,2025-01-21,Completed,100.0,No,N/A,96.7,80.7,97.1,18 Weeks,Paid
+STU0152,Komal Javed,31,Female,Machine Learning,Dr. Sana Malik,2025-11-16,Completed,100.0,No,N/A,99.4,94.2,91.5,20 Weeks,Refunded
+STU0153,Mehak Khan,25,Male,Web Development,Ms. Ayesha Khan,2026-03-18,Completed,100.0,No,N/A,96.3,91.8,66.1,10 Weeks,Paid
+STU0154,Naveed Iqbal,19,Male,Data Science,Mr. Umar Farooq,2025-10-20,Completed,100.0,No,N/A,96.2,73.6,66.5,14 Weeks,Paid
+STU0155,Mariam Mirza,25,Female,Web Development,Mr. Umar Farooq,2025-05-27,Completed,100.0,No,N/A,87.9,88.5,76.2,12 Weeks,Paid
+STU0156,Waleed Abbasi,34,Female,Graphic Design,Dr. Kamran Iqbal,2025-02-05,Dropped,53.4,Yes,Job Commitment,61.0,51.9,42.1,10 Weeks,Paid
+STU0157,Fatima Javed,31,Female,Cyber Security,Mr. Bilal Ahmed,2025-11-25,Dropped,46.5,Yes,Financial Issues,41.3,59.7,37.0,11 Weeks,Refunded
+STU0158,Kashif Yousaf,37,Male,Cyber Security,Ms. Ayesha Khan,2026-02-21,Dropped,40.6,Yes,Lost Interest,61.5,59.6,28.7,12 Weeks,Paid
+STU0159,Ahmed Iqbal,24,Male,Web Development,Ms. Zainab Tariq,2025-08-09,Completed,100.0,No,N/A,76.5,72.3,96.7,13 Weeks,Paid
+STU0160,Waleed Sheikh,26,Female,Web Development,Ms. Zainab Tariq,2025-06-10,Completed,100.0,No,N/A,77.2,76.3,74.9,9 Weeks,Paid
+STU0161,Talha Siddiqui,18,Female,UI/UX Design,Dr. Kamran Iqbal,2025-01-19,Dropped,46.9,Yes,Too Difficult,34.4,37.1,37.5,9 Weeks,Pending
+STU0162,Sadia Ansari,32,Male,Graphic Design,Ms. Hira Siddiqui,2025-12-19,Dropped,25.9,Yes,Health Issues,57.5,47.5,51.2,7 Weeks,Paid
+STU0163,Hassan Ahmed,18,Female,Machine Learning,Mr. Bilal Ahmed,2025-08-30,Dropped,15.1,Yes,Too Difficult,60.0,64.7,63.3,19 Weeks,Refunded
+STU0164,Ali Khan,35,Female,Web Development,Dr. Ahsan Raza,2026-03-20,Dropped,17.0,Yes,Job Commitment,40.5,32.1,50.5,8 Weeks,Pending
+STU0165,Bilal Malik,34,Male,Python Programming,Dr. Sana Malik,2026-01-16,In Progress,60.7,No,N/A,94.4,88.6,93.2,10 Weeks,Pending
+STU0166,Iqra Tariq,27,Male,Web Development,Dr. Ahsan Raza,2026-01-27,Completed,100.0,No,N/A,93.8,67.8,98.6,14 Weeks,Paid
+STU0167,Rabia Rashid,21,Male,Data Science,Dr. Sana Malik,2025-11-24,Completed,100.0,No,N/A,89.1,89.6,67.9,14 Weeks,Paid
+STU0168,Imran Ahmed,23,Female,Web Development,Dr. Ahsan Raza,2025-06-16,Completed,100.0,No,N/A,71.4,67.6,97.4,12 Weeks,Pending
+STU0169,Kashif Javed,28,Female,Web Development,Mr. Bilal Ahmed,2025-05-16,Completed,100.0,No,N/A,81.9,67.7,70.7,14 Weeks,Paid
+STU0170,Salman Abbasi,28,Male,Data Science,Mr. Umar Farooq,2025-01-23,Completed,100.0,No,N/A,83.1,94.4,76.9,12 Weeks,Paid
+STU0171,Iqra Raza,20,Female,UI/UX Design,Mr. Bilal Ahmed,2025-12-05,In Progress,76.8,No,N/A,90.4,88.1,68.0,10 Weeks,Paid
+STU0172,Noor Hussain,21,Male,Cyber Security,Ms. Ayesha Khan,2025-07-16,Completed,100.0,No,N/A,79.5,68.7,65.2,11 Weeks,Paid
+STU0173,Ahmed Sheikh,31,Female,Machine Learning,Ms. Ayesha Khan,2025-08-24,Dropped,33.2,Yes,Health Issues,24.6,33.1,47.2,20 Weeks,Refunded
+STU0174,Maham Hussain,31,Female,Web Development,Ms. Zainab Tariq,2026-03-11,Completed,100.0,No,N/A,74.2,75.5,82.3,13 Weeks,Paid
+STU0175,Areeba Butt,37,Female,Data Science,Ms. Hira Siddiqui,2025-02-07,Dropped,44.6,Yes,Financial Issues,42.3,51.6,43.3,11 Weeks,Paid
+STU0176,Areeba Butt,27,Female,UI/UX Design,Dr. Sana Malik,2025-04-14,Completed,100.0,No,N/A,79.6,98.2,72.0,10 Weeks,Paid
+STU0177,Farah Khan,32,Male,Digital Marketing,Ms. Zainab Tariq,2025-04-13,Completed,100.0,No,N/A,98.0,72.0,99.9,7 Weeks,Paid
+STU0178,Maham Abbasi,20,Female,Graphic Design,Ms. Zainab Tariq,2026-05-01,Completed,100.0,No,N/A,74.2,75.6,73.8,9 Weeks,Paid
+STU0179,Naveed Yousaf,38,Male,Cyber Security,Ms. Ayesha Khan,2025-02-18,Completed,100.0,No,N/A,86.3,92.7,77.6,16 Weeks,Pending
+STU0180,Rabia Qureshi,21,Male,Web Development,Ms. Ayesha Khan,2025-12-06,Completed,100.0,No,N/A,71.3,99.4,88.7,9 Weeks,Paid
+STU0181,Sidra Mirza,22,Female,Graphic Design,Dr. Ahsan Raza,2025-05-19,Completed,100.0,No,N/A,90.6,72.7,78.1,10 Weeks,Paid
+STU0182,Laiba Ansari,29,Female,UI/UX Design,Ms. Ayesha Khan,2025-11-05,Dropped,11.4,Yes,Job Commitment,62.3,35.0,37.5,6 Weeks,Pending
+STU0183,Bilal Farooq,25,Male,UI/UX Design,Mr. Bilal Ahmed,2025-10-17,Completed,100.0,No,N/A,71.3,89.9,65.8,8 Weeks,Paid
+STU0184,Ali Yousaf,24,Female,Digital Marketing,Dr. Kamran Iqbal,2025-01-31,Completed,100.0,No,N/A,82.2,71.5,87.4,7 Weeks,Paid
+STU0185,Omar Baig,21,Female,Cyber Security,Ms. Zainab Tariq,2026-02-16,Dropped,20.3,Yes,Financial Issues,51.7,57.9,48.1,11 Weeks,Paid
+STU0186,Hina Yousaf,36,Male,Digital Marketing,Mr. Bilal Ahmed,2025-07-28,Completed,100.0,No,N/A,80.4,94.6,86.6,7 Weeks,Paid
+STU0187,Maham Farooq,33,Male,Digital Marketing,Mr. Bilal Ahmed,2025-12-31,Dropped,15.1,Yes,Financial Issues,51.2,47.9,41.7,4 Weeks,Pending
+STU0188,Kashif Javed,34,Female,UI/UX Design,Dr. Kamran Iqbal,2026-03-02,In Progress,84.2,No,N/A,96.0,98.3,82.0,8 Weeks,Paid
+STU0189,Sana Tariq,35,Female,UI/UX Design,Mr. Bilal Ahmed,2025-04-01,Completed,100.0,No,N/A,72.5,66.1,91.6,9 Weeks,Paid
+STU0190,Noor Javed,19,Female,UI/UX Design,Dr. Sana Malik,2025-05-06,Completed,100.0,No,N/A,73.4,69.0,92.1,9 Weeks,Paid
+STU0191,Ayesha Baig,21,Male,Cyber Security,Dr. Sana Malik,2025-04-07,Dropped,46.3,Yes,Health Issues,33.4,65.0,43.0,15 Weeks,Refunded
+STU0192,Waleed Javed,26,Male,Digital Marketing,Ms. Hira Siddiqui,2025-07-28,Completed,100.0,No,N/A,74.2,72.2,72.2,7 Weeks,Paid
+STU0193,Sana Siddiqui,40,Male,Graphic Design,Dr. Sana Malik,2026-01-20,In Progress,86.5,No,N/A,72.9,98.7,92.5,10 Weeks,Pending
+STU0194,Rizwan Raza,38,Male,Machine Learning,Dr. Kamran Iqbal,2025-04-07,In Progress,86.4,No,N/A,84.7,85.2,74.4,15 Weeks,Paid
+STU0195,Ayesha Baig,38,Female,Graphic Design,Ms. Ayesha Khan,2025-03-13,Completed,100.0,No,N/A,84.6,85.4,95.4,8 Weeks,Paid
+STU0196,Sadia Butt,39,Male,Cyber Security,Dr. Ahsan Raza,2025-10-29,Dropped,16.7,Yes,Financial Issues,32.1,59.0,38.5,16 Weeks,Pending
+STU0197,Maham Iqbal,40,Male,Data Science,Mr. Umar Farooq,2025-04-03,Completed,100.0,No,N/A,97.9,70.5,81.0,13 Weeks,Refunded
+STU0198,Fatima Abbasi,38,Female,Machine Learning,Dr. Sana Malik,2025-03-14,Completed,100.0,No,N/A,80.8,67.9,88.3,16 Weeks,Paid
+STU0199,Ahmed Khan,40,Female,Cyber Security,Ms. Ayesha Khan,2025-06-10,Completed,100.0,No,N/A,84.3,69.6,72.9,10 Weeks,Paid
+STU0200,Hina Siddiqui,30,Male,Cyber Security,Mr. Bilal Ahmed,2025-10-04,Completed,100.0,No,N/A,72.7,93.2,68.6,10 Weeks,Paid
+STU0201,Shahzad Yousaf,39,Female,Data Science,Dr. Sana Malik,2026-06-01,Completed,100.0,No,N/A,83.2,90.3,87.0,14 Weeks,Paid
+STU0202,Iqra Hussain,38,Male,Data Science,Dr. Sana Malik,2026-03-26,Completed,100.0,No,N/A,91.9,77.3,80.0,16 Weeks,Paid
+STU0203,Faisal Ahmed,25,Female,Graphic Design,Dr. Kamran Iqbal,2025-06-17,In Progress,85.7,No,N/A,79.0,83.1,82.8,6 Weeks,Paid
+STU0204,Imran Qureshi,29,Male,Data Science,Ms. Zainab Tariq,2025-07-14,Dropped,8.9,Yes,Health Issues,60.0,30.4,39.4,14 Weeks,Paid
+STU0205,Junaid Qureshi,31,Female,Data Science,Ms. Ayesha Khan,2026-05-02,Dropped,19.4,Yes,Poor Instructor,21.8,32.1,56.6,10 Weeks,Pending
+STU0206,Hassan Sheikh,40,Female,Machine Learning,Dr. Sana Malik,2025-12-29,Dropped,33.1,Yes,Technical Problems,29.1,58.3,46.5,13 Weeks,Pending
+STU0207,Usman Khan,23,Female,Python Programming,Ms. Hira Siddiqui,2025-02-17,Dropped,11.4,Yes,Financial Issues,47.6,31.9,51.6,9 Weeks,Paid
+STU0208,Hassan Hussain,40,Male,Graphic Design,Ms. Zainab Tariq,2026-04-02,Dropped,45.3,Yes,Technical Problems,25.3,61.5,38.4,8 Weeks,Paid
+STU0209,Zainab Tariq,34,Male,UI/UX Design,Dr. Ahsan Raza,2026-05-08,In Progress,66.5,No,N/A,74.7,92.1,96.3,9 Weeks,Paid
+STU0210,Iqra Qureshi,28,Female,Python Programming,Ms. Ayesha Khan,2025-10-07,Dropped,26.1,Yes,Technical Problems,26.8,62.6,59.3,8 Weeks,Paid
+STU0211,Faisal Sheikh,28,Male,Digital Marketing,Ms. Zainab Tariq,2025-06-26,Dropped,14.9,Yes,No Time,56.2,64.3,63.2,4 Weeks,Refunded
+STU0212,Omar Javed,25,Male,Python Programming,Dr. Ahsan Raza,2026-01-07,In Progress,88.8,No,N/A,77.3,77.9,99.0,10 Weeks,Refunded
+STU0213,Hina Malik,24,Male,Cyber Security,Dr. Kamran Iqbal,2025-09-01,Dropped,40.0,Yes,Technical Problems,51.2,30.3,38.4,12 Weeks,Refunded
+STU0214,Noor Baig,20,Male,UI/UX Design,Mr. Bilal Ahmed,2025-01-24,Completed,100.0,No,N/A,72.8,97.2,96.4,7 Weeks,Paid
+STU0215,Areeba Butt,28,Female,Cyber Security,Mr. Umar Farooq,2025-08-19,Dropped,28.9,Yes,Health Issues,63.4,38.3,35.4,10 Weeks,Refunded
+STU0216,Zainab Javed,29,Male,Web Development,Ms. Zainab Tariq,2026-02-22,Dropped,47.9,Yes,Job Commitment,46.3,35.4,31.6,9 Weeks,Paid
+STU0217,Nida Butt,22,Male,Graphic Design,Dr. Sana Malik,2025-03-26,Completed,100.0,No,N/A,94.2,75.6,89.7,6 Weeks,Paid
+STU0218,Farah Tariq,21,Female,Digital Marketing,Ms. Ayesha Khan,2026-05-11,Completed,100.0,No,N/A,99.7,66.1,79.2,6 Weeks,Paid
+STU0219,Zeeshan Raza,18,Male,Machine Learning,Dr. Sana Malik,2026-05-05,Dropped,12.2,Yes,No Time,57.1,43.0,50.2,15 Weeks,Pending
+STU0220,Areeba Ansari,18,Female,UI/UX Design,Dr. Kamran Iqbal,2026-04-19,Completed,100.0,No,N/A,98.3,66.8,97.3,8 Weeks,Paid
+STU0221,Sadia Qureshi,35,Female,Machine Learning,Dr. Ahsan Raza,2025-02-25,Dropped,20.1,Yes,Lost Interest,40.1,35.2,49.6,14 Weeks,Pending
+STU0222,Waleed Ansari,35,Female,Data Science,Ms. Hira Siddiqui,2026-03-27,Dropped,16.0,Yes,Too Difficult,59.8,48.4,50.2,13 Weeks,Refunded
+STU0223,Adeel Mirza,29,Male,Digital Marketing,Mr. Bilal Ahmed,2026-03-05,Completed,100.0,No,N/A,76.6,96.4,92.2,4 Weeks,Paid
+STU0224,Kashif Chaudhry,23,Male,Data Science,Dr. Sana Malik,2026-02-02,Dropped,34.4,Yes,Lost Interest,55.6,55.8,55.6,12 Weeks,Pending
+STU0225,Omar Ansari,35,Female,Digital Marketing,Mr. Bilal Ahmed,2025-06-13,In Progress,61.1,No,N/A,91.0,98.2,84.7,6 Weeks,Paid
+STU0226,Rabia Farooq,28,Male,UI/UX Design,Dr. Ahsan Raza,2026-05-08,Dropped,38.1,Yes,Lost Interest,20.9,46.7,38.3,7 Weeks,Refunded
+STU0227,Areeba Rashid,21,Female,Machine Learning,Mr. Umar Farooq,2025-02-21,In Progress,93.0,No,N/A,95.8,98.6,78.1,14 Weeks,Pending
+STU0228,Sidra Farooq,30,Female,Digital Marketing,Mr. Umar Farooq,2026-03-17,Dropped,48.6,Yes,Health Issues,63.2,52.7,32.0,7 Weeks,Paid
+STU0229,Mehak Tariq,38,Male,Machine Learning,Ms. Zainab Tariq,2026-06-05,Dropped,51.8,Yes,Health Issues,54.7,49.9,32.3,18 Weeks,Refunded
+STU0230,Zeeshan Iqbal,25,Male,Machine Learning,Ms. Hira Siddiqui,2026-04-27,Dropped,24.1,Yes,Health Issues,34.4,52.3,63.5,15 Weeks,Paid
+STU0231,Kashif Chaudhry,35,Female,Graphic Design,Ms. Ayesha Khan,2025-06-02,Completed,100.0,No,N/A,83.1,79.7,70.8,6 Weeks,Paid
+STU0232,Bilal Raza,28,Male,UI/UX Design,Dr. Kamran Iqbal,2025-08-14,Completed,100.0,No,N/A,72.2,94.6,75.3,7 Weeks,Paid
+STU0233,Hamza Yousaf,31,Male,Machine Learning,Dr. Ahsan Raza,2025-08-29,Completed,100.0,No,N/A,99.6,96.3,89.7,13 Weeks,Paid
+STU0234,Bilal Ahmed,30,Female,Data Science,Mr. Bilal Ahmed,2025-01-23,Dropped,27.5,Yes,Poor Instructor,44.9,62.4,46.6,11 Weeks,Paid
+STU0235,Hamza Sheikh,20,Female,Python Programming,Ms. Ayesha Khan,2025-10-30,Completed,100.0,No,N/A,89.9,86.0,72.0,6 Weeks,Paid
+STU0236,Amna Baig,19,Female,Graphic Design,Ms. Zainab Tariq,2025-10-07,In Progress,70.3,No,N/A,89.3,78.6,78.0,9 Weeks,Paid
+STU0237,Naveed Qureshi,36,Male,UI/UX Design,Dr. Ahsan Raza,2025-04-03,Completed,100.0,No,N/A,74.5,89.4,68.4,8 Weeks,Paid
+STU0238,Areeba Ahmed,34,Male,Cyber Security,Ms. Ayesha Khan,2025-11-03,Completed,100.0,No,N/A,98.1,85.0,73.2,14 Weeks,Paid
+STU0239,Mariam Yousaf,26,Female,UI/UX Design,Ms. Ayesha Khan,2025-01-18,Dropped,58.5,Yes,Technical Problems,56.4,34.4,41.9,7 Weeks,Paid
+STU0240,Mehak Rashid,34,Female,Data Science,Ms. Ayesha Khan,2025-11-14,Completed,100.0,No,N/A,78.3,81.0,95.6,14 Weeks,Paid
+STU0241,Naveed Chaudhry,31,Female,Cyber Security,Dr. Kamran Iqbal,2025-08-19,Dropped,37.0,Yes,No Time,63.4,33.5,29.2,14 Weeks,Pending
+STU0242,Areeba Butt,40,Male,UI/UX Design,Dr. Ahsan Raza,2025-10-06,Completed,100.0,No,N/A,82.1,86.6,88.8,6 Weeks,Paid
+STU0243,Bilal Tariq,22,Female,UI/UX Design,Ms. Zainab Tariq,2025-03-03,Completed,100.0,No,N/A,94.5,75.6,74.8,8 Weeks,Paid
+STU0244,Laiba Chaudhry,19,Male,Digital Marketing,Ms. Ayesha Khan,2025-11-04,Completed,100.0,No,N/A,75.6,72.4,93.8,8 Weeks,Paid
+STU0245,Fatima Tariq,19,Female,Graphic Design,Dr. Ahsan Raza,2025-11-11,In Progress,80.4,No,N/A,87.1,71.1,95.6,7 Weeks,Paid
+STU0246,Salman Baig,23,Female,Digital Marketing,Ms. Hira Siddiqui,2026-01-16,In Progress,79.7,No,N/A,89.1,69.3,66.1,6 Weeks,Paid
+STU0247,Nida Tariq,38,Male,Digital Marketing,Dr. Sana Malik,2025-03-05,Dropped,46.2,Yes,Financial Issues,51.0,40.0,40.5,6 Weeks,Refunded
+STU0248,Ahmed Tariq,26,Female,Graphic Design,Mr. Umar Farooq,2025-09-16,In Progress,97.7,No,N/A,90.5,81.6,69.6,6 Weeks,Paid
+STU0249,Sidra Malik,18,Female,Cyber Security,Mr. Umar Farooq,2025-03-26,Completed,100.0,No,N/A,76.5,75.6,83.2,12 Weeks,Paid
+STU0250,Hina Iqbal,22,Male,Graphic Design,Dr. Ahsan Raza,2025-10-02,Completed,100.0,No,N/A,78.3,76.4,74.7,6 Weeks,Paid
+STU0251,Kashif Ahmed,36,Male,Cyber Security,Ms. Hira Siddiqui,2025-06-22,Completed,100.0,No,N/A,89.7,99.9,74.1,11 Weeks,Paid
+STU0252,Farah Farooq,27,Male,Web Development,Ms. Zainab Tariq,2025-07-14,Completed,100.0,No,N/A,98.2,77.5,75.5,14 Weeks,Paid
+STU0253,Hina Qureshi,28,Female,Machine Learning,Mr. Umar Farooq,2025-05-30,In Progress,67.1,No,N/A,90.4,76.7,68.1,20 Weeks,Paid
+STU0254,Omar Mirza,21,Female,Graphic Design,Mr. Umar Farooq,2026-04-06,Completed,100.0,No,N/A,89.0,85.3,86.7,9 Weeks,Paid
+STU0255,Amna Raza,33,Female,Cyber Security,Mr. Bilal Ahmed,2025-03-25,Dropped,12.6,Yes,Job Commitment,29.0,44.3,47.8,11 Weeks,Paid
+STU0256,Ayesha Siddiqui,37,Female,Digital Marketing,Dr. Kamran Iqbal,2026-06-03,Completed,100.0,No,N/A,92.8,70.9,91.8,7 Weeks,Paid
+STU0257,Laiba Iqbal,18,Male,Cyber Security,Dr. Sana Malik,2025-10-04,Dropped,5.3,Yes,Health Issues,44.0,55.6,63.0,13 Weeks,Pending
+STU0258,Hina Sheikh,32,Female,Web Development,Dr. Kamran Iqbal,2025-12-11,Completed,100.0,No,N/A,81.5,85.6,70.8,10 Weeks,Paid
+STU0259,Talha Siddiqui,24,Male,Machine Learning,Mr. Bilal Ahmed,2025-03-01,Dropped,24.8,Yes,Technical Problems,28.5,63.2,61.7,19 Weeks,Paid
+STU0260,Fatima Malik,38,Male,Data Science,Dr. Ahsan Raza,2025-07-07,Dropped,7.1,Yes,Too Difficult,59.4,39.0,46.4,16 Weeks,Pending
+STU0261,Hina Qureshi,39,Male,Data Science,Mr. Umar Farooq,2025-11-23,Completed,100.0,No,N/A,84.2,70.4,89.3,10 Weeks,Paid
+STU0262,Omar Hussain,34,Male,Machine Learning,Ms. Hira Siddiqui,2025-03-02,Dropped,33.1,Yes,Job Commitment,47.8,39.9,56.4,13 Weeks,Paid
+STU0263,Ayesha Malik,36,Female,Cyber Security,Mr. Bilal Ahmed,2026-05-16,Dropped,32.3,Yes,Too Difficult,29.3,62.7,38.2,14 Weeks,Paid
+STU0264,Zeeshan Baig,19,Male,Data Science,Mr. Bilal Ahmed,2026-04-28,Completed,100.0,No,N/A,97.1,87.6,81.0,15 Weeks,Refunded
+STU0265,Usman Farooq,28,Female,Python Programming,Ms. Zainab Tariq,2025-12-03,Completed,100.0,No,N/A,73.5,94.8,96.2,8 Weeks,Paid
+STU0266,Adeel Qureshi,38,Male,Graphic Design,Ms. Ayesha Khan,2026-04-19,In Progress,67.1,No,N/A,82.0,98.7,74.5,8 Weeks,Paid
+STU0267,Mehak Abbasi,29,Male,Machine Learning,Mr. Bilal Ahmed,2026-05-06,Completed,100.0,No,N/A,97.3,81.9,84.9,14 Weeks,Paid
+STU0268,Laiba Rashid,36,Male,UI/UX Design,Ms. Hira Siddiqui,2026-04-09,Completed,100.0,No,N/A,71.9,87.9,65.4,9 Weeks,Pending
+STU0269,Mehak Ahmed,18,Male,Data Science,Ms. Zainab Tariq,2025-05-29,Completed,100.0,No,N/A,89.9,87.4,70.2,11 Weeks,Paid
+STU0270,Kashif Abbasi,25,Male,UI/UX Design,Ms. Zainab Tariq,2026-04-28,Completed,100.0,No,N/A,79.9,74.7,82.7,9 Weeks,Paid
+STU0271,Shahzad Ahmed,35,Male,UI/UX Design,Ms. Ayesha Khan,2025-10-19,In Progress,77.4,No,N/A,73.6,82.4,87.9,6 Weeks,Paid
+STU0272,Komal Butt,35,Female,Graphic Design,Ms. Hira Siddiqui,2025-08-22,Completed,100.0,No,N/A,83.7,76.9,93.9,7 Weeks,Paid
+STU0273,Sara Farooq,33,Male,UI/UX Design,Dr. Kamran Iqbal,2025-05-13,Dropped,5.1,Yes,Health Issues,36.0,52.2,57.0,7 Weeks,Pending
+STU0274,Bilal Qureshi,19,Male,Data Science,Ms. Zainab Tariq,2026-02-25,Dropped,11.6,Yes,Lost Interest,58.3,37.5,58.0,11 Weeks,Pending
+STU0275,Sidra Ansari,34,Male,UI/UX Design,Mr. Bilal Ahmed,2025-02-01,Completed,100.0,No,N/A,85.0,83.6,66.7,10 Weeks,Pending
+STU0276,Rabia Sheikh,32,Male,Machine Learning,Mr. Bilal Ahmed,2025-07-04,Dropped,32.7,Yes,Lost Interest,37.3,64.3,61.6,17 Weeks,Paid
+STU0277,Farah Iqbal,24,Male,Cyber Security,Mr. Umar Farooq,2025-03-09,Completed,100.0,No,N/A,95.3,84.2,76.0,15 Weeks,Paid
+STU0278,Adeel Rashid,36,Female,Digital Marketing,Mr. Umar Farooq,2026-03-30,Completed,100.0,No,N/A,90.8,76.3,69.0,5 Weeks,Paid
+STU0279,Hamza Sheikh,39,Female,Cyber Security,Mr. Bilal Ahmed,2025-09-11,Completed,100.0,No,N/A,74.4,88.5,72.0,10 Weeks,Paid
+STU0280,Talha Javed,30,Male,Python Programming,Mr. Umar Farooq,2026-01-05,In Progress,61.3,No,N/A,94.4,68.6,95.4,7 Weeks,Paid
+STU0281,Mehak Baig,25,Female,Python Programming,Dr. Sana Malik,2025-11-19,In Progress,98.1,No,N/A,79.4,84.3,65.5,9 Weeks,Paid
+STU0282,Farah Hussain,22,Male,Web Development,Mr. Umar Farooq,2026-03-07,Dropped,9.1,Yes,Too Difficult,63.3,55.7,29.8,13 Weeks,Paid
+STU0283,Hina Ansari,36,Female,Python Programming,Ms. Ayesha Khan,2025-06-07,Completed,100.0,No,N/A,97.9,85.9,92.1,7 Weeks,Paid
+STU0284,Waleed Tariq,24,Female,Digital Marketing,Ms. Hira Siddiqui,2025-02-01,Completed,100.0,No,N/A,93.6,70.6,84.0,5 Weeks,Paid
+STU0285,Waleed Baig,25,Male,Digital Marketing,Dr. Ahsan Raza,2025-02-04,Completed,100.0,No,N/A,99.9,93.8,99.3,8 Weeks,Paid
+STU0286,Noor Mirza,34,Female,Digital Marketing,Ms. Zainab Tariq,2025-04-24,Completed,100.0,No,N/A,86.2,74.9,96.9,4 Weeks,Paid
+STU0287,Naveed Khan,38,Male,Python Programming,Dr. Sana Malik,2025-07-07,Completed,100.0,No,N/A,72.5,68.4,99.0,7 Weeks,Paid
+STU0288,Hassan Siddiqui,18,Female,Web Development,Ms. Hira Siddiqui,2025-10-31,Completed,100.0,No,N/A,86.1,89.6,99.2,14 Weeks,Paid
+STU0289,Rizwan Abbasi,31,Female,Python Programming,Dr. Ahsan Raza,2026-05-09,Dropped,48.7,Yes,Poor Instructor,45.1,50.1,34.1,7 Weeks,Paid
+STU0290,Hassan Chaudhry,34,Male,Cyber Security,Mr. Umar Farooq,2025-09-05,Completed,100.0,No,N/A,88.6,91.5,85.5,10 Weeks,Paid
+STU0291,Areeba Javed,27,Male,Graphic Design,Mr. Umar Farooq,2026-01-12,Completed,100.0,No,N/A,94.7,66.1,70.5,9 Weeks,Paid
+STU0292,Ayesha Sheikh,24,Female,Digital Marketing,Dr. Sana Malik,2026-05-31,In Progress,65.5,No,N/A,71.3,85.0,78.8,8 Weeks,Paid
+STU0293,Imran Ahmed,35,Female,Cyber Security,Ms. Ayesha Khan,2025-03-27,Completed,100.0,No,N/A,75.5,86.6,73.8,14 Weeks,Paid
+STU0294,Iqra Malik,27,Male,Graphic Design,Dr. Sana Malik,2026-01-28,Completed,100.0,No,N/A,87.4,98.3,77.5,6 Weeks,Paid
+STU0295,Maham Farooq,18,Female,Digital Marketing,Dr. Sana Malik,2025-12-19,Completed,100.0,No,N/A,90.8,70.3,84.8,8 Weeks,Paid
+STU0296,Rizwan Chaudhry,27,Female,Web Development,Ms. Ayesha Khan,2025-07-12,Completed,100.0,No,N/A,80.8,88.8,76.6,11 Weeks,Paid
+STU0297,Hassan Khan,34,Male,Machine Learning,Dr. Kamran Iqbal,2026-04-25,In Progress,65.5,No,N/A,86.2,74.2,96.0,16 Weeks,Paid
+STU0298,Talha Rashid,27,Male,Web Development,Ms. Zainab Tariq,2025-08-27,Completed,100.0,No,N/A,100.0,81.5,92.1,10 Weeks,Paid
+STU0299,Junaid Siddiqui,32,Male,Data Science,Mr. Bilal Ahmed,2025-09-21,Completed,100.0,No,N/A,95.4,93.2,86.5,10 Weeks,Paid
+STU0300,Nida Mirza,29,Female,Machine Learning,Ms. Zainab Tariq,2025-10-01,Completed,100.0,No,N/A,92.8,73.1,74.3,17 Weeks,Paid
+STU0301,Sidra Javed,36,Male,UI/UX Design,Dr. Kamran Iqbal,2026-05-16,Completed,100.0,No,N/A,99.1,87.2,74.6,8 Weeks,Paid
+STU0302,Waleed Ansari,33,Male,Cyber Security,Mr. Bilal Ahmed,2025-07-06,Dropped,9.3,Yes,Technical Problems,31.3,64.0,33.9,16 Weeks,Paid
+STU0303,Shahzad Butt,21,Female,UI/UX Design,Ms. Zainab Tariq,2026-04-27,Dropped,40.4,Yes,No Time,29.5,36.5,39.5,10 Weeks,Pending
+STU0304,Mariam Ahmed,23,Female,UI/UX Design,Mr. Bilal Ahmed,2026-03-15,Dropped,6.2,Yes,Too Difficult,21.9,50.1,31.4,9 Weeks,Refunded
+STU0305,Rizwan Yousaf,33,Female,Cyber Security,Mr. Bilal Ahmed,2025-08-21,Completed,100.0,No,N/A,91.6,88.2,74.9,15 Weeks,Paid
+STU0306,Rabia Baig,37,Male,Web Development,Dr. Sana Malik,2025-08-02,In Progress,92.0,No,N/A,75.5,88.1,74.3,9 Weeks,Paid
+STU0307,Amna Ansari,37,Male,Cyber Security,Ms. Ayesha Khan,2026-04-11,Dropped,16.1,Yes,Financial Issues,58.7,47.7,41.8,10 Weeks,Pending
+STU0308,Shahzad Chaudhry,19,Female,Data Science,Dr. Sana Malik,2026-03-31,Completed,100.0,No,N/A,70.0,97.8,88.7,14 Weeks,Paid
+STU0309,Usman Hussain,33,Male,UI/UX Design,Ms. Ayesha Khan,2025-11-22,Completed,100.0,No,N/A,92.2,91.7,89.4,8 Weeks,Paid
+STU0310,Laiba Khan,30,Male,Graphic Design,Ms. Hira Siddiqui,2025-08-31,Completed,100.0,No,N/A,70.2,91.0,65.2,9 Weeks,Paid
+STU0311,Areeba Iqbal,31,Female,Cyber Security,Mr. Bilal Ahmed,2026-03-18,Dropped,40.8,Yes,Health Issues,31.4,59.9,41.9,13 Weeks,Pending
+STU0312,Zainab Tariq,32,Male,Digital Marketing,Ms. Ayesha Khan,2025-10-01,In Progress,82.5,No,N/A,93.2,78.9,69.8,6 Weeks,Pending
+STU0313,Ayesha Siddiqui,33,Female,Web Development,Ms. Ayesha Khan,2025-04-29,In Progress,83.9,No,N/A,90.5,66.8,78.6,10 Weeks,Paid
+STU0314,Salman Ahmed,23,Female,Data Science,Ms. Zainab Tariq,2025-11-28,Dropped,38.5,Yes,Poor Instructor,52.6,62.6,41.0,10 Weeks,Pending
+STU0315,Sara Chaudhry,25,Male,Python Programming,Mr. Bilal Ahmed,2025-07-04,Dropped,20.7,Yes,Lost Interest,21.5,51.0,45.6,10 Weeks,Pending
+STU0316,Hassan Raza,35,Female,Data Science,Ms. Hira Siddiqui,2025-05-02,Completed,100.0,No,N/A,81.9,85.5,83.1,13 Weeks,Paid
+STU0317,Shahzad Mirza,21,Male,Digital Marketing,Mr. Umar Farooq,2026-01-15,Completed,100.0,No,N/A,75.8,97.5,85.1,5 Weeks,Paid
+STU0318,Imran Ansari,25,Female,Digital Marketing,Ms. Zainab Tariq,2025-04-20,In Progress,94.2,No,N/A,94.4,85.1,89.3,8 Weeks,Refunded
+STU0319,Talha Butt,31,Female,UI/UX Design,Dr. Ahsan Raza,2025-03-21,Completed,100.0,No,N/A,77.7,78.4,92.6,6 Weeks,Paid
+STU0320,Waleed Iqbal,36,Female,Graphic Design,Mr. Bilal Ahmed,2026-04-19,Completed,100.0,No,N/A,94.6,67.7,97.6,9 Weeks,Paid
+STU0321,Mehak Chaudhry,22,Male,Web Development,Ms. Ayesha Khan,2026-02-23,Completed,100.0,No,N/A,96.2,72.2,72.1,9 Weeks,Paid
+STU0322,Mehak Butt,33,Female,Data Science,Ms. Zainab Tariq,2025-07-01,Completed,100.0,No,N/A,92.9,84.0,66.5,13 Weeks,Paid
+STU0323,Adeel Javed,19,Female,Machine Learning,Dr. Kamran Iqbal,2025-02-22,Completed,100.0,No,N/A,76.7,85.2,66.9,20 Weeks,Paid
+STU0324,Mehak Hussain,23,Female,Machine Learning,Dr. Sana Malik,2026-04-05,Dropped,30.3,Yes,No Time,51.0,30.4,33.4,20 Weeks,Paid
+STU0325,Areeba Hussain,32,Male,Graphic Design,Mr. Bilal Ahmed,2025-07-27,Completed,100.0,No,N/A,85.0,72.4,89.5,8 Weeks,Paid
+STU0326,Adeel Khan,23,Female,Web Development,Ms. Zainab Tariq,2025-06-01,In Progress,81.7,No,N/A,95.7,71.9,93.0,10 Weeks,Paid
+STU0327,Fatima Abbasi,21,Male,Machine Learning,Dr. Ahsan Raza,2025-03-28,Completed,100.0,No,N/A,79.5,82.0,73.8,20 Weeks,Pending
+STU0328,Zeeshan Chaudhry,18,Female,Web Development,Ms. Ayesha Khan,2025-10-05,Completed,100.0,No,N/A,83.5,76.7,77.6,14 Weeks,Paid
+STU0329,Waleed Butt,39,Female,Digital Marketing,Ms. Zainab Tariq,2025-01-28,Completed,100.0,No,N/A,87.3,87.7,71.1,8 Weeks,Paid
+STU0330,Mehak Rashid,30,Male,Data Science,Ms. Ayesha Khan,2026-01-10,Completed,100.0,No,N/A,74.3,70.9,93.3,13 Weeks,Paid
+STU0331,Noor Rashid,34,Female,Machine Learning,Dr. Kamran Iqbal,2025-12-27,Dropped,40.9,Yes,Job Commitment,52.0,51.2,40.8,17 Weeks,Pending
+STU0332,Areeba Malik,21,Male,Machine Learning,Ms. Zainab Tariq,2026-05-25,Dropped,45.0,Yes,No Time,49.8,62.9,53.0,14 Weeks,Paid
+STU0333,Iqra Sheikh,32,Male,Python Programming,Mr. Bilal Ahmed,2025-11-14,Dropped,47.1,Yes,Technical Problems,23.7,39.2,31.2,10 Weeks,Paid
+STU0334,Usman Javed,23,Female,Machine Learning,Dr. Kamran Iqbal,2025-07-01,Dropped,52.3,Yes,Poor Instructor,34.6,46.7,64.0,17 Weeks,Paid
+STU0335,Ahmed Khan,34,Male,Graphic Design,Ms. Hira Siddiqui,2025-10-02,Completed,100.0,No,N/A,72.7,75.8,79.4,10 Weeks,Paid
+STU0336,Ahmed Javed,29,Male,Graphic Design,Dr. Kamran Iqbal,2026-06-01,In Progress,78.6,No,N/A,70.3,80.1,75.3,9 Weeks,Paid
+STU0337,Laiba Yousaf,40,Female,Cyber Security,Mr. Umar Farooq,2026-03-14,Dropped,45.5,Yes,Technical Problems,37.5,43.2,35.5,15 Weeks,Pending
+STU0338,Mehak Ansari,24,Female,Graphic Design,Dr. Ahsan Raza,2025-03-26,Completed,100.0,No,N/A,78.7,87.3,86.6,6 Weeks,Paid
+STU0339,Mariam Khan,33,Male,Machine Learning,Ms. Hira Siddiqui,2025-09-05,Dropped,15.2,Yes,Too Difficult,24.6,39.4,53.6,12 Weeks,Paid
+STU0340,Areeba Raza,35,Female,Cyber Security,Mr. Bilal Ahmed,2025-04-22,Dropped,59.9,Yes,Financial Issues,40.9,57.7,38.2,13 Weeks,Paid
+STU0341,Rizwan Tariq,19,Male,Web Development,Ms. Zainab Tariq,2026-01-28,Completed,100.0,No,N/A,70.4,99.1,90.0,14 Weeks,Paid
+STU0342,Sara Javed,34,Male,Data Science,Mr. Umar Farooq,2025-01-19,Completed,100.0,No,N/A,90.4,75.9,76.3,11 Weeks,Paid
+STU0343,Hamza Hussain,36,Male,UI/UX Design,Dr. Kamran Iqbal,2026-02-24,In Progress,93.7,No,N/A,76.5,69.0,87.2,8 Weeks,Paid
+STU0344,Sadia Raza,39,Female,Web Development,Dr. Ahsan Raza,2026-05-15,Dropped,48.1,Yes,No Time,41.4,50.9,39.9,12 Weeks,Paid
+STU0345,Rizwan Iqbal,18,Female,Python Programming,Ms. Hira Siddiqui,2026-03-19,In Progress,64.9,No,N/A,77.0,99.4,92.6,10 Weeks,Paid
+STU0346,Danish Baig,26,Male,Machine Learning,Ms. Ayesha Khan,2026-05-16,Dropped,43.9,Yes,Financial Issues,45.2,49.0,44.6,19 Weeks,Paid
+STU0347,Mehak Chaudhry,37,Male,Machine Learning,Ms. Hira Siddiqui,2025-04-12,Dropped,34.8,Yes,Financial Issues,40.4,57.2,45.2,16 Weeks,Refunded
+STU0348,Danish Qureshi,38,Female,Data Science,Ms. Ayesha Khan,2025-09-03,Completed,100.0,No,N/A,85.7,82.4,84.3,16 Weeks,Paid
+STU0349,Imran Abbasi,39,Female,Data Science,Mr. Umar Farooq,2026-05-02,In Progress,65.1,No,N/A,96.2,72.1,82.0,10 Weeks,Paid
+STU0350,Komal Ahmed,29,Female,Python Programming,Ms. Hira Siddiqui,2025-07-30,Completed,100.0,No,N/A,97.6,88.0,97.5,6 Weeks,Paid
+STU0351,Bilal Malik,25,Female,Python Programming,Dr. Sana Malik,2026-01-20,Completed,100.0,No,N/A,72.1,75.6,98.1,10 Weeks,Refunded
+STU0352,Imran Chaudhry,39,Female,Web Development,Dr. Kamran Iqbal,2026-01-29,Completed,100.0,No,N/A,75.4,91.2,79.5,12 Weeks,Paid
+STU0353,Danish Javed,28,Female,Data Science,Dr. Kamran Iqbal,2026-03-05,Dropped,27.1,Yes,Job Commitment,35.2,35.5,64.9,14 Weeks,Refunded
+STU0354,Noor Baig,32,Female,Cyber Security,Dr. Ahsan Raza,2025-12-22,Completed,100.0,No,N/A,86.4,78.1,84.3,14 Weeks,Paid
+STU0355,Danish Khan,40,Female,Python Programming,Mr. Bilal Ahmed,2025-08-04,Completed,100.0,No,N/A,99.8,75.6,75.5,6 Weeks,Paid
+STU0356,Areeba Rashid,24,Male,Data Science,Ms. Hira Siddiqui,2025-12-05,Dropped,12.6,Yes,Poor Instructor,36.5,50.4,34.3,11 Weeks,Paid
+STU0357,Fatima Butt,29,Female,UI/UX Design,Dr. Kamran Iqbal,2025-04-09,Dropped,50.1,Yes,Technical Problems,24.3,52.5,26.5,10 Weeks,Paid
+STU0358,Hina Mirza,19,Female,Data Science,Mr. Bilal Ahmed,2026-02-09,Completed,100.0,No,N/A,88.1,65.4,92.2,15 Weeks,Paid
+STU0359,Junaid Raza,25,Female,Digital Marketing,Mr. Umar Farooq,2026-02-12,Completed,100.0,No,N/A,91.9,78.8,80.6,5 Weeks,Paid
+STU0360,Usman Siddiqui,33,Male,Cyber Security,Ms. Zainab Tariq,2025-12-15,Dropped,31.2,Yes,Technical Problems,53.5,49.2,35.5,10 Weeks,Paid
+STU0361,Danish Rashid,20,Male,Cyber Security,Dr. Kamran Iqbal,2026-02-25,Completed,100.0,No,N/A,92.1,73.6,67.5,14 Weeks,Paid
+STU0362,Rizwan Yousaf,22,Female,Cyber Security,Dr. Ahsan Raza,2026-02-28,Dropped,23.9,Yes,Health Issues,49.5,56.9,31.8,12 Weeks,Pending
+STU0363,Faisal Khan,28,Male,Web Development,Mr. Umar Farooq,2025-11-26,Dropped,46.7,Yes,Financial Issues,58.4,33.9,27.2,9 Weeks,Refunded
+STU0364,Mehak Siddiqui,40,Male,UI/UX Design,Dr. Kamran Iqbal,2025-12-18,Completed,100.0,No,N/A,76.4,84.1,91.3,7 Weeks,Paid
+STU0365,Sana Chaudhry,21,Male,Python Programming,Mr. Umar Farooq,2026-05-06,Dropped,16.0,Yes,Too Difficult,51.3,39.5,43.6,8 Weeks,Paid
+STU0366,Junaid Baig,35,Male,Cyber Security,Dr. Ahsan Raza,2025-11-23,Dropped,58.7,Yes,No Time,24.5,41.0,59.7,14 Weeks,Paid
+STU0367,Hina Tariq,34,Female,Web Development,Dr. Ahsan Raza,2025-12-31,Completed,100.0,No,N/A,92.3,65.6,89.0,10 Weeks,Paid
+STU0368,Kashif Mirza,39,Male,Graphic Design,Dr. Kamran Iqbal,2025-03-07,In Progress,97.0,No,N/A,76.8,77.0,78.7,6 Weeks,Paid
+STU0369,Omar Siddiqui,27,Male,Web Development,Dr. Kamran Iqbal,2025-10-30,In Progress,72.8,No,N/A,86.3,72.2,69.9,10 Weeks,Paid
+STU0370,Mariam Khan,28,Female,Machine Learning,Dr. Kamran Iqbal,2025-08-20,Completed,100.0,No,N/A,86.7,98.2,69.1,14 Weeks,Paid
+STU0371,Mehak Hussain,37,Male,Graphic Design,Dr. Sana Malik,2025-02-12,Completed,100.0,No,N/A,75.6,69.6,65.9,8 Weeks,Refunded
+STU0372,Noor Farooq,30,Female,Web Development,Ms. Zainab Tariq,2025-12-04,Completed,100.0,No,N/A,84.3,82.6,86.2,8 Weeks,Paid
+STU0373,Omar Iqbal,20,Male,Machine Learning,Ms. Zainab Tariq,2026-02-10,Dropped,27.5,Yes,Lost Interest,63.6,62.4,63.0,12 Weeks,Pending
+STU0374,Areeba Yousaf,36,Male,UI/UX Design,Ms. Ayesha Khan,2025-03-19,In Progress,76.7,No,N/A,93.3,86.3,93.9,9 Weeks,Paid
+STU0375,Fatima Iqbal,27,Female,UI/UX Design,Dr. Kamran Iqbal,2025-03-13,In Progress,69.6,No,N/A,86.1,99.4,66.4,6 Weeks,Paid
+STU0376,Komal Baig,20,Male,Graphic Design,Mr. Bilal Ahmed,2026-01-10,Completed,100.0,No,N/A,78.8,97.2,89.1,9 Weeks,Pending
+STU0377,Danish Farooq,40,Male,Machine Learning,Ms. Ayesha Khan,2025-12-22,Dropped,6.4,Yes,Job Commitment,40.4,61.4,60.8,19 Weeks,Paid
+STU0378,Hamza Abbasi,35,Female,Data Science,Dr. Ahsan Raza,2025-07-16,Completed,100.0,No,N/A,91.2,90.4,99.1,12 Weeks,Paid
+STU0379,Rizwan Sheikh,38,Male,Machine Learning,Ms. Ayesha Khan,2025-08-20,Completed,100.0,No,N/A,74.3,91.9,66.8,14 Weeks,Paid
+STU0380,Sadia Tariq,24,Female,Machine Learning,Ms. Zainab Tariq,2026-06-04,Completed,100.0,No,N/A,84.9,82.5,93.3,16 Weeks,Paid
+STU0381,Mariam Ahmed,38,Female,Cyber Security,Dr. Ahsan Raza,2025-08-02,Dropped,5.4,Yes,Lost Interest,59.7,39.7,50.1,14 Weeks,Paid
+STU0382,Faisal Yousaf,39,Male,Machine Learning,Ms. Zainab Tariq,2025-06-29,Completed,100.0,No,N/A,72.6,68.8,99.8,16 Weeks,Paid
+STU0383,Hassan Sheikh,33,Male,Digital Marketing,Ms. Ayesha Khan,2026-04-19,Completed,100.0,No,N/A,96.9,93.7,91.5,6 Weeks,Paid
+STU0384,Laiba Raza,33,Female,Graphic Design,Dr. Kamran Iqbal,2025-11-06,Completed,100.0,No,N/A,76.3,67.0,85.0,10 Weeks,Refunded
+STU0385,Sadia Farooq,37,Male,Digital Marketing,Mr. Umar Farooq,2025-08-15,Completed,100.0,No,N/A,73.9,84.7,83.2,8 Weeks,Paid
+STU0386,Rabia Chaudhry,35,Male,Web Development,Dr. Ahsan Raza,2026-05-24,Dropped,39.4,Yes,Technical Problems,25.3,59.7,57.0,11 Weeks,Paid
+STU0387,Rabia Butt,30,Male,Web Development,Mr. Bilal Ahmed,2026-01-26,Completed,100.0,No,N/A,79.0,84.2,91.8,14 Weeks,Paid
+STU0388,Komal Javed,28,Female,Web Development,Dr. Kamran Iqbal,2025-12-14,Completed,100.0,No,N/A,84.2,66.2,69.8,13 Weeks,Paid
+STU0389,Waleed Raza,22,Female,Python Programming,Dr. Ahsan Raza,2026-01-03,Completed,100.0,No,N/A,79.5,83.8,72.3,10 Weeks,Paid
+STU0390,Danish Ahmed,26,Female,Digital Marketing,Ms. Ayesha Khan,2025-07-20,In Progress,82.3,No,N/A,81.7,85.8,95.3,8 Weeks,Paid
+STU0391,Omar Raza,32,Male,UI/UX Design,Ms. Zainab Tariq,2025-11-27,In Progress,71.8,No,N/A,85.8,71.1,78.1,9 Weeks,Paid
+STU0392,Laiba Siddiqui,24,Male,Machine Learning,Ms. Zainab Tariq,2025-02-18,Dropped,45.3,Yes,No Time,43.6,57.1,30.7,19 Weeks,Refunded
+STU0393,Komal Ahmed,21,Female,Cyber Security,Dr. Ahsan Raza,2025-09-11,Completed,100.0,No,N/A,98.0,89.0,85.8,10 Weeks,Paid
+STU0394,Sana Siddiqui,23,Female,Graphic Design,Ms. Ayesha Khan,2026-02-18,Completed,100.0,No,N/A,78.6,83.6,92.0,8 Weeks,Paid
+STU0395,Faisal Rashid,25,Male,Python Programming,Ms. Ayesha Khan,2025-08-23,Completed,100.0,No,N/A,86.3,84.2,74.5,10 Weeks,Pending
+STU0396,Fatima Raza,31,Female,Graphic Design,Mr. Bilal Ahmed,2025-12-14,Completed,100.0,No,N/A,73.9,81.5,88.6,10 Weeks,Paid
+STU0397,Komal Rashid,22,Male,UI/UX Design,Ms. Zainab Tariq,2025-12-28,In Progress,87.8,No,N/A,90.1,83.7,99.1,8 Weeks,Paid
+STU0398,Mehak Hussain,29,Female,Data Science,Mr. Bilal Ahmed,2025-06-20,Completed,100.0,No,N/A,84.0,73.1,72.8,15 Weeks,Pending
+STU0399,Hamza Sheikh,29,Male,Digital Marketing,Ms. Ayesha Khan,2025-03-11,Completed,100.0,No,N/A,70.9,81.6,77.3,6 Weeks,Paid
+STU0400,Shahzad Tariq,37,Male,Cyber Security,Mr. Bilal Ahmed,2025-04-24,Completed,100.0,No,N/A,89.5,92.7,83.6,10 Weeks,Paid
+STU0401,Iqra Farooq,39,Male,UI/UX Design,Ms. Zainab Tariq,2025-12-13,In Progress,83.0,No,N/A,93.5,80.2,92.6,7 Weeks,Paid
+STU0402,Bilal Yousaf,30,Female,Data Science,Ms. Zainab Tariq,2025-10-11,Completed,100.0,No,N/A,94.7,71.2,98.5,12 Weeks,Paid
+STU0403,Rizwan Javed,27,Female,Python Programming,Ms. Zainab Tariq,2025-04-13,Dropped,53.8,Yes,Financial Issues,60.6,52.3,25.0,7 Weeks,Pending
+STU0404,Waleed Raza,36,Male,Web Development,Dr. Kamran Iqbal,2025-03-13,Dropped,21.5,Yes,Technical Problems,55.7,53.8,61.7,10 Weeks,Pending
+STU0405,Faisal Khan,25,Female,Machine Learning,Dr. Kamran Iqbal,2026-05-05,In Progress,97.7,No,N/A,70.0,84.6,99.3,17 Weeks,Paid
+STU0406,Noor Qureshi,22,Female,Digital Marketing,Mr. Bilal Ahmed,2025-11-10,Completed,100.0,No,N/A,76.3,71.1,69.9,7 Weeks,Paid
+STU0407,Shahzad Baig,40,Female,Machine Learning,Mr. Bilal Ahmed,2025-07-09,Dropped,12.9,Yes,Financial Issues,59.8,53.0,64.0,12 Weeks,Paid
+STU0408,Iqra Mirza,26,Female,UI/UX Design,Ms. Hira Siddiqui,2025-08-27,Completed,100.0,No,N/A,76.8,79.9,65.3,9 Weeks,Paid
+STU0409,Laiba Hussain,32,Male,Python Programming,Ms. Ayesha Khan,2025-08-19,Completed,100.0,No,N/A,73.4,81.9,89.2,9 Weeks,Paid
+STU0410,Rabia Javed,18,Female,Web Development,Ms. Zainab Tariq,2025-05-22,In Progress,63.0,No,N/A,89.0,92.9,75.9,13 Weeks,Paid
+STU0411,Salman Sheikh,36,Female,UI/UX Design,Dr. Ahsan Raza,2025-12-18,Completed,100.0,No,N/A,99.3,75.3,70.9,9 Weeks,Paid
+STU0412,Usman Mirza,20,Female,UI/UX Design,Mr. Umar Farooq,2025-08-16,Completed,100.0,No,N/A,78.8,90.8,66.0,6 Weeks,Paid
+STU0413,Rizwan Chaudhry,23,Female,Machine Learning,Dr. Sana Malik,2026-01-16,Completed,100.0,No,N/A,73.3,71.1,85.7,16 Weeks,Paid
+STU0414,Shahzad Abbasi,25,Female,UI/UX Design,Mr. Bilal Ahmed,2025-09-08,Dropped,23.9,Yes,Financial Issues,23.8,35.1,62.4,6 Weeks,Refunded
+STU0415,Adeel Sheikh,33,Male,Web Development,Dr. Kamran Iqbal,2025-03-31,Completed,100.0,No,N/A,77.9,93.7,66.8,10 Weeks,Paid
+STU0416,Sara Malik,35,Female,Cyber Security,Dr. Kamran Iqbal,2026-03-23,In Progress,60.5,No,N/A,97.8,80.7,88.7,14 Weeks,Refunded
+STU0417,Sidra Iqbal,34,Female,Graphic Design,Mr. Bilal Ahmed,2026-01-20,Completed,100.0,No,N/A,87.5,81.1,88.6,6 Weeks,Paid
+STU0418,Faisal Hussain,24,Male,Digital Marketing,Dr. Ahsan Raza,2025-06-26,In Progress,60.5,No,N/A,72.9,68.6,80.6,4 Weeks,Paid
+STU0419,Salman Siddiqui,30,Male,Data Science,Ms. Ayesha Khan,2025-08-05,Dropped,54.2,Yes,No Time,29.8,51.0,29.9,15 Weeks,Paid
+STU0420,Hassan Hussain,19,Female,Machine Learning,Dr. Kamran Iqbal,2025-10-09,Dropped,40.1,Yes,Health Issues,61.5,39.7,42.1,13 Weeks,Paid
+STU0421,Sadia Malik,22,Female,Digital Marketing,Dr. Sana Malik,2026-01-24,Completed,100.0,No,N/A,72.1,99.3,72.0,6 Weeks,Paid
+STU0422,Sadia Siddiqui,38,Male,Data Science,Dr. Ahsan Raza,2025-06-04,Completed,100.0,No,N/A,72.2,85.0,73.8,12 Weeks,Paid
+STU0423,Areeba Raza,35,Male,Cyber Security,Dr. Ahsan Raza,2025-06-12,Dropped,54.8,Yes,Job Commitment,45.9,48.0,62.6,12 Weeks,Paid
+STU0424,Areeba Ahmed,38,Male,Cyber Security,Ms. Hira Siddiqui,2025-04-13,Completed,100.0,No,N/A,87.0,97.7,77.6,16 Weeks,Paid
+STU0425,Kashif Malik,38,Female,Digital Marketing,Ms. Zainab Tariq,2025-10-13,Dropped,40.6,Yes,Lost Interest,27.9,31.4,40.4,6 Weeks,Paid
+STU0426,Kashif Raza,35,Female,Data Science,Ms. Zainab Tariq,2025-10-24,Completed,100.0,No,N/A,71.1,65.9,99.9,15 Weeks,Paid
+STU0427,Laiba Baig,39,Male,UI/UX Design,Dr. Sana Malik,2026-05-28,Completed,100.0,No,N/A,80.1,90.2,79.2,6 Weeks,Paid
+STU0428,Fatima Sheikh,21,Female,Data Science,Mr. Bilal Ahmed,2026-03-25,Dropped,41.0,Yes,Financial Issues,41.2,62.1,26.8,13 Weeks,Paid
+STU0429,Areeba Butt,21,Male,Data Science,Ms. Hira Siddiqui,2026-04-12,Completed,100.0,No,N/A,94.0,72.7,93.2,10 Weeks,Paid
+STU0430,Farah Farooq,32,Male,Web Development,Dr. Ahsan Raza,2025-08-06,Completed,100.0,No,N/A,73.6,69.9,79.5,9 Weeks,Paid
+STU0431,Sidra Sheikh,31,Female,Machine Learning,Mr. Bilal Ahmed,2025-03-29,Dropped,47.8,Yes,Financial Issues,20.7,47.0,25.3,18 Weeks,Refunded
+STU0432,Mehak Raza,38,Female,Web Development,Ms. Hira Siddiqui,2026-01-18,Dropped,29.8,Yes,Financial Issues,30.8,36.1,52.7,12 Weeks,Pending
+STU0433,Nida Hussain,19,Male,Cyber Security,Ms. Ayesha Khan,2026-02-05,Dropped,11.5,Yes,Lost Interest,43.9,33.3,39.5,11 Weeks,Paid
+STU0434,Nida Qureshi,26,Female,Machine Learning,Ms. Zainab Tariq,2025-01-26,Completed,100.0,No,N/A,74.8,97.3,66.9,19 Weeks,Paid
+STU0435,Sidra Rashid,28,Female,Python Programming,Dr. Sana Malik,2026-05-10,Dropped,14.7,Yes,Lost Interest,55.3,47.0,29.6,10 Weeks,Pending
+STU0436,Hassan Ansari,36,Female,Digital Marketing,Dr. Ahsan Raza,2026-04-10,Completed,100.0,No,N/A,77.1,79.4,72.0,6 Weeks,Pending
+STU0437,Omar Butt,22,Male,Cyber Security,Dr. Ahsan Raza,2025-02-15,Dropped,30.0,Yes,Health Issues,37.4,34.8,53.8,14 Weeks,Refunded
+STU0438,Mehak Farooq,36,Male,Graphic Design,Ms. Ayesha Khan,2025-03-26,Dropped,30.2,Yes,Financial Issues,27.7,42.0,60.5,9 Weeks,Pending
+STU0439,Iqra Tariq,28,Female,Cyber Security,Dr. Sana Malik,2025-09-28,In Progress,83.1,No,N/A,95.1,74.8,90.6,16 Weeks,Paid
+STU0440,Maham Mirza,30,Female,Machine Learning,Ms. Ayesha Khan,2025-03-03,Completed,100.0,No,N/A,71.3,99.7,90.7,12 Weeks,Paid
+STU0441,Ayesha Khan,33,Female,UI/UX Design,Mr. Bilal Ahmed,2026-04-24,In Progress,87.0,No,N/A,82.2,72.6,77.5,10 Weeks,Paid
+STU0442,Noor Baig,40,Male,UI/UX Design,Ms. Ayesha Khan,2025-05-19,Completed,100.0,No,N/A,83.6,92.0,95.6,10 Weeks,Paid
+STU0443,Nida Raza,37,Female,Cyber Security,Dr. Ahsan Raza,2025-12-17,Completed,100.0,No,N/A,82.8,74.4,98.1,14 Weeks,Paid
+STU0444,Hassan Javed,40,Male,Digital Marketing,Mr. Bilal Ahmed,2026-04-10,Completed,100.0,No,N/A,88.6,77.8,71.1,7 Weeks,Paid
+STU0445,Talha Butt,29,Female,Digital Marketing,Dr. Kamran Iqbal,2026-04-08,Completed,100.0,No,N/A,92.6,95.5,89.6,7 Weeks,Paid
+STU0446,Noor Raza,24,Female,Graphic Design,Ms. Ayesha Khan,2025-11-27,Dropped,29.9,Yes,Poor Instructor,42.6,59.0,43.8,8 Weeks,Paid
+STU0447,Nida Mirza,38,Male,Data Science,Mr. Umar Farooq,2026-03-06,In Progress,63.0,No,N/A,74.9,68.9,70.2,12 Weeks,Paid
+STU0448,Ali Tariq,34,Female,Cyber Security,Dr. Kamran Iqbal,2025-09-01,Completed,100.0,No,N/A,82.6,90.8,65.8,11 Weeks,Paid
+STU0449,Imran Siddiqui,27,Male,Digital Marketing,Mr. Umar Farooq,2025-04-29,Completed,100.0,No,N/A,90.0,83.6,84.2,6 Weeks,Paid
+STU0450,Naveed Sheikh,23,Male,Web Development,Mr. Bilal Ahmed,2025-01-24,In Progress,61.8,No,N/A,80.6,81.0,70.8,10 Weeks,Pending
+STU0451,Waleed Siddiqui,29,Female,Machine Learning,Mr. Bilal Ahmed,2026-05-15,Dropped,36.6,Yes,Too Difficult,39.8,42.9,33.2,17 Weeks,Pending
+STU0452,Naveed Mirza,28,Female,Graphic Design,Ms. Zainab Tariq,2026-05-24,Dropped,56.2,Yes,Financial Issues,54.6,63.2,62.1,9 Weeks,Paid
+STU0453,Zainab Ansari,19,Male,Graphic Design,Ms. Ayesha Khan,2025-05-15,Completed,100.0,No,N/A,94.0,90.5,97.3,10 Weeks,Paid
+STU0454,Sana Iqbal,18,Male,Graphic Design,Ms. Zainab Tariq,2025-07-24,Dropped,29.5,Yes,Lost Interest,24.2,31.9,50.7,7 Weeks,Pending
+STU0455,Areeba Siddiqui,40,Female,Data Science,Ms. Hira Siddiqui,2025-11-16,Completed,100.0,No,N/A,88.1,82.9,67.0,11 Weeks,Paid
+STU0456,Shahzad Baig,27,Male,Cyber Security,Dr. Kamran Iqbal,2026-01-11,Dropped,24.3,Yes,Job Commitment,64.0,60.6,28.5,12 Weeks,Pending
+STU0457,Sidra Abbasi,20,Male,Cyber Security,Dr. Kamran Iqbal,2025-08-09,Dropped,9.7,Yes,Health Issues,29.4,46.6,59.7,14 Weeks,Paid
+STU0458,Farah Ansari,19,Female,Graphic Design,Mr. Umar Farooq,2025-08-25,Completed,100.0,No,N/A,92.7,69.8,71.5,9 Weeks,Paid
+STU0459,Adeel Malik,38,Female,UI/UX Design,Dr. Kamran Iqbal,2025-10-11,Completed,100.0,No,N/A,70.1,74.2,98.5,7 Weeks,Paid
+STU0460,Imran Qureshi,26,Female,Machine Learning,Ms. Ayesha Khan,2025-06-18,Dropped,6.6,Yes,Health Issues,54.4,47.3,63.8,15 Weeks,Pending
+STU0461,Hamza Ahmed,26,Female,Digital Marketing,Dr. Kamran Iqbal,2025-08-15,In Progress,66.4,No,N/A,71.8,76.2,95.7,4 Weeks,Paid
+STU0462,Hamza Javed,28,Female,Digital Marketing,Mr. Umar Farooq,2026-01-07,Dropped,40.1,Yes,No Time,23.5,36.8,50.1,8 Weeks,Pending
+STU0463,Noor Ansari,31,Female,Graphic Design,Mr. Bilal Ahmed,2025-06-18,Completed,100.0,No,N/A,87.4,93.8,65.5,8 Weeks,Paid
+STU0464,Hassan Malik,22,Male,Data Science,Ms. Zainab Tariq,2025-09-21,Dropped,50.7,Yes,No Time,55.8,49.6,52.6,11 Weeks,Paid
+STU0465,Ali Malik,25,Male,Digital Marketing,Mr. Bilal Ahmed,2025-12-02,In Progress,94.7,No,N/A,87.9,91.7,77.0,5 Weeks,Paid
+STU0466,Maham Ahmed,24,Male,Web Development,Dr. Ahsan Raza,2026-02-18,In Progress,76.6,No,N/A,92.9,68.9,65.7,9 Weeks,Paid
+STU0467,Salman Iqbal,36,Male,Python Programming,Mr. Bilal Ahmed,2025-02-25,Completed,100.0,No,N/A,79.0,65.4,68.4,8 Weeks,Paid
+STU0468,Hassan Malik,36,Male,Digital Marketing,Dr. Sana Malik,2026-03-23,Dropped,57.2,Yes,Lost Interest,35.7,35.6,45.0,6 Weeks,Paid
+STU0469,Adeel Chaudhry,40,Male,Web Development,Ms. Zainab Tariq,2026-03-10,Completed,100.0,No,N/A,99.2,68.5,72.5,14 Weeks,Paid
+STU0470,Zainab Mirza,22,Female,Data Science,Ms. Hira Siddiqui,2025-12-06,Dropped,28.3,Yes,Health Issues,43.1,44.3,55.5,13 Weeks,Paid
+STU0471,Rizwan Tariq,35,Female,Graphic Design,Mr. Umar Farooq,2026-05-16,Completed,100.0,No,N/A,73.5,74.9,86.0,6 Weeks,Paid
+STU0472,Areeba Baig,34,Male,Cyber Security,Ms. Ayesha Khan,2026-05-01,Dropped,49.1,Yes,Job Commitment,62.3,42.9,25.5,16 Weeks,Pending
+STU0473,Salman Abbasi,21,Male,Machine Learning,Dr. Kamran Iqbal,2025-06-15,Dropped,45.8,Yes,Lost Interest,60.2,35.9,39.5,13 Weeks,Paid
+STU0474,Salman Abbasi,33,Female,UI/UX Design,Mr. Bilal Ahmed,2025-06-05,Completed,100.0,No,N/A,92.7,93.0,98.0,10 Weeks,Paid
+STU0475,Sadia Khan,23,Female,UI/UX Design,Ms. Hira Siddiqui,2026-01-28,Dropped,32.4,Yes,Too Difficult,48.3,34.7,29.0,9 Weeks,Refunded
+STU0476,Sadia Ansari,34,Female,Machine Learning,Ms. Hira Siddiqui,2025-07-21,Dropped,46.8,Yes,Job Commitment,49.7,48.2,44.7,13 Weeks,Paid
+STU0477,Amna Javed,39,Female,Python Programming,Mr. Bilal Ahmed,2026-05-20,In Progress,64.6,No,N/A,83.5,94.9,80.5,9 Weeks,Paid
+STU0478,Imran Ansari,33,Male,UI/UX Design,Dr. Ahsan Raza,2025-12-28,Completed,100.0,No,N/A,73.3,88.6,88.1,9 Weeks,Paid
+STU0479,Usman Chaudhry,29,Male,Cyber Security,Ms. Hira Siddiqui,2025-08-07,Dropped,38.9,Yes,Too Difficult,35.9,64.2,37.8,13 Weeks,Pending
+STU0480,Hassan Sheikh,21,Female,Cyber Security,Mr. Bilal Ahmed,2025-12-11,Dropped,27.7,Yes,Poor Instructor,22.5,38.5,34.4,12 Weeks,Pending
+STU0481,Adeel Rashid,18,Female,Python Programming,Dr. Kamran Iqbal,2026-05-17,Completed,100.0,No,N/A,82.7,83.0,79.7,9 Weeks,Paid
